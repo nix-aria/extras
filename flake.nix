@@ -3,6 +3,8 @@
         nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
         aria.url = "github:sysfab/aria";
 
+        nixcord.url = "github:4evy/nixcord/main";
+
         zen-browser = {
             url = "github:youwen5/zen-browser-flake";
             inputs.nixpkgs.follows = "nixpkgs";
