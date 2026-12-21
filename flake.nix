@@ -1,5 +1,6 @@
 {
     inputs = {
+        nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
         aria.url = "github:sysfab/aria";
 
         zen-browser = {
