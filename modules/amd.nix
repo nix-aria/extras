@@ -1,6 +1,6 @@
 { ... }: {
     flake.amd = { ... }: {
-        flake.modules.amd = { lib, ... }: with lib; {
+        flake.global.modules.amd = { lib, ... }: with lib; {
             boot.initrd.kernelModules = [ "amdgpu" ];
             services.xserver.videoDrivers = [ "amdgpu" ];
 

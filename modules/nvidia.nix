@@ -1,6 +1,6 @@
 { ... }: {
     flake.nvidia = { ... }: {
-        flake.modules.nvidia = { lib, ... }: with lib; {
+        flake.global.modules.nvidia = { lib, ... }: with lib; {
             services.xserver.videoDrivers = [ "nvidia" ];
 
             hardware = {

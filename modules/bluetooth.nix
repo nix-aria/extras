@@ -1,6 +1,6 @@
 { ... }: {
     flake.bluetooth = { ... }: {
-        flake.modules.bluetooth = { ... }: {
+        flake.global.modules.bluetooth = { ... }: {
             hardware.bluetooth = {
                 enable = true;
                 powerOnBoot = true;
